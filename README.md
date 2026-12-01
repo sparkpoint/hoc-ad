@@ -1,8 +1,8 @@
 # hoc
-### Latest from Substack
 
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+## Links
+
+- - [My Substack](https://substack.com/@uzaxsyw)
 
 A developing framework for peaceful communities, esoterically, economically, and sociologically inspired.
 Abstract: Trust is commonly treated as a moral sentiment or a social contract between equals. This
