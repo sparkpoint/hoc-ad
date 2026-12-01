@@ -1,4 +1,4 @@
-# hoc
+# ad hoc
 
 ## Links
 
