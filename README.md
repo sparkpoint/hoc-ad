@@ -18,5 +18,5 @@ intersection of type and depth. Violation of trust is then not merely a social f
 event: either a learning pang necessary for individuation, or the work of a parasitic complex that
 feeds on integration without doing the work of achieving it.
 
-I'm posting a varied collection of documents or writings because I am being shadowbanned on all platforms.  The Reddit posts are intended to prove that I have the following accounts: Atomjuice/Reddit.  Uzaxsyw/Substack.  Also, Spitzerks/Instagram
+I'm posting a varied collection of documents or writings because I am being shadowbanned on all platforms.  The Reddit posts are intended to prove that I have the following accounts: Atomjuice/Reddit.  Uzaxsyw/Substack.  Malarchy/Youtube.  Also, Spitzerks/Instagram
 © Kelly Spitzer d/b/a Versebloom Press, 2026
