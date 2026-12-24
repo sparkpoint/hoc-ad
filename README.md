@@ -12,7 +12,7 @@ deception would have been easier.
 Because every person belongs to many groups at once — family, craft, friendship, creed — trust
 cannot be assigned to a person whole. It must be assigned to a person within a clade. And
 because relationships differ in depth, trust must also be graded along an axis of obligation: Self,
-Nuclear Family, Friend/Clanmember, Ally, Enemy, Stranger.
+Nuclear Family, Friend/Clanmember, Ally, Stranger.
 This gives us a two-axis model — the Clade Matrix — where every relationship sits at an
 intersection of type and depth. Violation of trust is then not merely a social failure but a psychic
 event: either a learning pang necessary for individuation, or the work of a parasitic complex that
